@@ -22,7 +22,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am currently working as a Member of Technical Staff at [The Forecasting Company](https://theforecastingcompany.com). We develop forecasting systems starting with foundational models for time series.
+I am currently working as a Member of Technical Staff at [The Forecasting Company](https://theforecastingcompany.com). We develop forecasting systems starting with foundation models for time series.
 
 I worked as a researcher and software engineer for [Polymathic AI](https://polymathic-ai.org/) to accelerate science with AI and HPC.
 
