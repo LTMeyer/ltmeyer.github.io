@@ -10,10 +10,16 @@ profile:
   image_circular: true # crops the image to make it circular
   address:
 
-news: false # includes a list of news items
-latest_posts: false # includes a list of the newest posts
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
+
+announcements:
+  enabled: false # includes a list of news items
+
+latest_posts:
+  enabled: true # includes a list of the newest posts
+  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
+  limit: 3 # leave blank to include all the blog posts
 ---
 
 I am researcher and software engineer currently working for [Polymathic AI](https://polymathic-ai.org/) to accelerate science with AI and HPC.

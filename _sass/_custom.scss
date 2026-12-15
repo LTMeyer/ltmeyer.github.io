@@ -1,0 +1,33 @@
+/*******************************************************************************
+ * Site-specific styles, loaded after the al_folio_core theme
+ ******************************************************************************/
+
+$inria-red-color: #e63312;
+
+:root {
+  --global-theme-color: #{$inria-red-color};
+  --global-hover-color: #{$inria-red-color};
+}
+
+p,
+li {
+  text-align: justify;
+}
+
+div .intro {
+  color: var(--global-text-color-light);
+}
+
+blockquote {
+  border: 3px solid transparent;
+  border-radius: 5px 15px;
+  background-image:
+    linear-gradient(white, white), linear-gradient(155deg, var(--global-theme-color), 15%, var(--global-bg-color) 30%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  font-size: x-large;
+
+  p {
+    color: var(--global-theme-color);
+  }
+}
