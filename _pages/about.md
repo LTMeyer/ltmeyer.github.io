@@ -29,7 +29,7 @@ I worked as a researcher and software engineer for [Polymathic AI](https://polym
 I completed my PhD in computer science and applied mathematics at Université Grenoble Alpes in partnership with INRIA and EDF. My research, under the supervision of [Bruno Raffin](https://team.inria.fr/datamove/team-members/bruno-raffin/), focused on _training deep learning models for numerical simulation at scale_.
 
 <h2>
-  <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" style="color: inherit">selected publications</a>
+  <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" style="color: inherit">Selected Publications</a>
 </h2>
 
 {% include selected_papers.liquid %}
