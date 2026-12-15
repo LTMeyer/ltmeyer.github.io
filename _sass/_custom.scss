@@ -21,8 +21,7 @@ div .intro {
 blockquote {
   border: 3px solid transparent;
   border-radius: 5px 15px;
-  background-image:
-    linear-gradient(white, white), linear-gradient(155deg, var(--global-theme-color), 15%, var(--global-bg-color) 30%);
+  background-image: linear-gradient(white, white), linear-gradient(155deg, var(--global-theme-color), 15%, var(--global-bg-color) 30%);
   background-origin: border-box;
   background-clip: padding-box, border-box;
   font-size: x-large;

@@ -229,6 +229,9 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - requirements.txt
+  - test/
+  - update.md
   - gems/
   - migrations/
   - vendor
