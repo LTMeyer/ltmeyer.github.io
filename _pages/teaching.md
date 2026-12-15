@@ -3,8 +3,8 @@ layout: page
 permalink: /teaching/
 title: Teaching
 description:
-nav: true
-nav_order: 5
+nav: false # hidden from the site navigation, only reachable by its URL
+sitemap: false
 ---
 
 During the PhD, I had the pleasure to be _Teaching Assistant_ for the following classes.
