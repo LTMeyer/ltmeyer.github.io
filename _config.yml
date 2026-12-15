@@ -386,6 +386,7 @@ filtered_bibtex_keywords:
     google_scholar_id,
     hal,
     html,
+    huggingface,
     inspirehep_id,
     pdf,
     pmid,
