@@ -31,3 +31,17 @@ blockquote {
     color: var(--global-theme-color);
   }
 }
+
+// Publication buttons: black text in capitals, rectangular frame, optional logo
+.publications ol.bibliography li .links a.btn {
+  border-radius: 0;
+  text-transform: uppercase;
+
+  .btn-icon {
+    display: inline-block;
+    width: auto;
+    height: 1.5em;
+    margin-right: 0.4em;
+    vertical-align: middle;
+  }
+}
